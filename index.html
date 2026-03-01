@@ -2,20 +2,55 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Halaman Home</title>
+    <title>Home Page</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav>
-      <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact</a></li>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-title">MyPortfolio</div>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <h1>Selamat Datang di halaman Home</h1>
-    <footer>
-      <p>&copy; 2026 Halaman Home. All rights reserved.</p>
+
+    <!-- Hero / Welcome Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Welcome to My Website</h1>
+        <p>
+          I am a web developer passionate about building modern and responsive
+          websites.
+        </p>
+        <button>Learn More</button>
+      </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section class="profile" id="profile">
+      <div class="profile-container">
+        <h2>About Me</h2>
+        <p class="bio">
+          Hi, I'm Jefli. I am an Information Systems student who loves web
+          development, UI design, and learning new technologies.
+        </p>
+        <p class="description">
+          I have experience working with HTML, CSS, JavaScript, React, and
+          Laravel. My goal is to create clean, efficient, and user-friendly
+          applications.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="footer-content">
+        <p>Email: example@email.com</p>
+        <p>Instagram: @username</p>
+        <p class="copyright">©2023 MyPortfolio. All Rights Reserved.</p>
+      </div>
     </footer>
   </body>
 </html>
